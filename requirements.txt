@@ -1,0 +1,6 @@
+ipdb==0.13.13
+pandas==2.3.3
+scikit_learn==1.7.2
+torch==2.4.1+cu124
+torchaudio==2.4.1+cu124
+torchmetrics==1.4.2
